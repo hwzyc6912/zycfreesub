@@ -35,7 +35,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 79.176.255.15
+  servername: None
 - name: 🇮🇱 IL 05 - xiaohe
   type: vmess
   server: 169.150.248.97
